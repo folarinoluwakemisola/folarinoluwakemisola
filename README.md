@@ -1,4 +1,4 @@
-# Hi, I'm Oluwakemisola Folarin 👋
+# Hi, I am Oluwakemisola Folarin 👋
 
 Welcome to my GitHub!
 
@@ -36,7 +36,7 @@ I'm committed to continuously learning, building and sharing projects that trans
 - LinkedIn: [Connect with me](www.linkedin.com/in/oluwakemisola-folarin)
 - GitHub: You're already here!
 
-**Learning. Building. Growing. 🚀
+Learning. Building. Growing. 🚀
 
 <!--
 **folarinoluwakemisola/folarinoluwakemisola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
