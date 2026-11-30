@@ -2,7 +2,7 @@
 
 Welcome to my GitHub!
 
-I'm an Accounting student at Obafemi Awolowo University, passionate about exploring the intersection of Finance, Data Analytics and Technology.
+I am an Accounting student at Obafemi Awolowo University, passionate about exploring the intersection of Finance, Data Analytics and Technology.
 
 I am interested in understanding how data and technology can improve financial decision-making, solve business problems and create meaningful impact.
 
